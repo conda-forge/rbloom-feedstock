@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: rbloom
-  version: "1.5.4"
+  version: "1.6.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: ea6804f837c14d8ff041b07df8666798ac1ddcab709e139d06b0ea69d627f827
+  sha256: d2ad5e4ce95bd007a79105b93e5f14b011794851ee9a736f78fbe03fe9d0e7e7
 
 build:
-  number: 3
+  number: 0
   script:
     - cargo-bundle-licenses --format yaml --output THIRDPARTY.yml
     - python -m pip install . -vv --no-deps --no-build-isolation
